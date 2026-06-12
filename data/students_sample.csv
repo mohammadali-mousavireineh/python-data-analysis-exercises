@@ -1,0 +1,9 @@
+student_id,name,age,course,score,city
+1,Amir,21,Python,88,Tehran
+2,Neda,22,Data Analysis,92,Amol
+3,Reza,20,Python,,Sari
+4,Sara,23,Machine Learning,95,Amol
+5,Ali,21,Data Analysis,76,Tehran
+6,Mina,,Python,84,Rasht
+7,Hossein,24,Machine Learning,89,Sari
+8,Zahra,22,Data Analysis,,Amol

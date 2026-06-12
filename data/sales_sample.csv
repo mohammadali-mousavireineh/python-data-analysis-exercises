@@ -1,0 +1,11 @@
+order_id,date,region,product,units,unit_price,salesperson
+1001,2026-01-05,North,Laptop,2,850,Ali
+1002,2026-01-06,South,Mouse,10,15,Sara
+1003,2026-01-07,East,Keyboard,5,40,Reza
+1004,2026-01-08,West,Monitor,3,220,Mina
+1005,2026-01-09,North,Mouse,8,15,Ali
+1006,2026-01-10,South,Laptop,1,850,Sara
+1007,2026-01-11,East,Monitor,2,220,Reza
+1008,2026-01-12,West,Keyboard,6,40,Mina
+1009,2026-01-13,North,Monitor,1,220,Ali
+1010,2026-01-14,South,Keyboard,4,40,Sara

@@ -1,0 +1,29 @@
+name: Python Check
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  run-solutions:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run solution scripts
+        run: |
+          python solutions/01_pandas_basics_solution.py
+          python solutions/02_cleaning_missing_values_solution.py
+          python solutions/03_groupby_analysis_solution.py
